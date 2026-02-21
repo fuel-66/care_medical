@@ -1,0 +1,7 @@
+Patient Login: http://localhost/care_medical/pages/common/patient_login.php
+
+Patient Register: http://localhost/care_medical/pages/common/patient_register.php
+
+-------------------IMP PATH---------------------
+
+http://localhost/care_medical/index.php
